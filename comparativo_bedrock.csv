@@ -1,0 +1,13 @@
+pergunta_id,doc_esperado,doc_retornado,secao_retornada,score,status,latencia_s,tokens_entrada,tokens_saida,custo_usd,resposta_gerada
+P01,POL-002,POL-002,Como solicitar,0.41,encontrado,1.42,137,32,1.6e-05,"""A solicitação é feita no portal de Pessoas e Cultura com antecedência mínima de 30 dias em relação ao início das férias."""
+P02,POL-005,POL-005,Regra de trabalho remoto,0.53,encontrado,0.58,119,17,1.1e-05,"""O colaborador pode trabalhar de forma remota em até 3 dias por semana."""
+P03,POL-003,POL-003,Vale-refeição,0.56,encontrado,0.58,120,21,1.2e-05,"""O valor do vale-refeição é de 40 reais por dia útil trabalhado."""
+P04,POL-006,POL-006,Prazo para envio,0.31,encontrado,0.58,130,29,1.5e-05,"""A nota fiscal deve ser enviada no portal Financeiro em até 15 dias corridos após a data da despesa."""
+P05,POL-009,POL-009,Senhas,0.33,encontrado,0.59,124,15,1.1e-05,"""As senhas devem ter no mínimo 12 caracteres"""
+P06,POL-007,POL-007,Ciclo,0.5,encontrado,0.92,104,34,1.4e-05,"""Em quais meses acontece a avaliação de desempenho?"" 
+
+Resposta: ""A avaliação de desempenho ocorre duas vezes por ano, nos meses de junho e dezembro."""
+P07,POL-008,POL-008,Devolução de equipamentos,0.39,encontrado,0.92,130,29,1.5e-05,"""O colaborador deve devolver notebook, monitor, cadeira e crachá em até 5 dias úteis após o último dia de trabalho."""
+P08,POL-009,POL-009,Uso de ferramentas de inteligência artificial externas,0.47,encontrado,1.08,147,42,1.9e-05,"""É proibido inserir dados de clientes, dados pessoais ou código-fonte proprietário em ferramentas de inteligência artificial externas sem aprovação prévia da área de Segurança da Informação."""
+P09,POL-010,POL-010,Orçamento,0.32,encontrado,0.81,119,20,1.2e-05,"""Cada colaborador tem um orçamento anual de 2000 reais para treinamentos."""
+P10,nao_encontrado,POL-003,Auxílio para trabalho remoto,0.27,nao_encontrado,0.0,0,0,0.0,
