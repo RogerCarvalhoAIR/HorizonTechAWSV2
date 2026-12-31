@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.aws
+.aws/
+.ipynb_checkpoints/
+
+# Artefatos de build e saidas intermediarias
+ingestao_raw.zip
+saida_parte4.json
+
+# Insumos do enunciado (nao fazem parte da entrega)
+*.zip
+\[AIR\]*.pdf
